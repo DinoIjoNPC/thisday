@@ -1,36 +1,35 @@
 # This Day — Untuk mu, Zayyan
 
-Website ulang tahun statis, siap dipakai di GitHub Pages atau dijalankan lokal melalui Termux.
+Website kejutan ulang tahun statis untuk GitHub Pages.
 
-## Isi folder
+## Isi proyek
 
-- `index.html` — seluruh halaman, gaya, animasi, dan interaksi.
-- `assets/` — tiga GIF beruang orisinal dengan latar transparan.
-- `music/billie.mp3` — lagu yang dipasang sebagai musik latar dan mengulang otomatis.
+- `index.html` — seluruh halaman, animasi, dan interaksi.
+- `assets/` — GIF beruang ilustrasi.
+- `music/billie.mp3` — audio MP3 penuh (sekitar 3 menit 29 detik).
+- `.nojekyll` — menonaktifkan pemrosesan Jekyll pada GitHub Pages.
 
-## Menjalankan dari Termux
+## Fitur
 
-Pastikan ZIP `thisday.zip` berada di folder Download Android.
+- Halaman pembuka putih dengan dekorasi beruang samar dan tombol pink.
+- Nama Zayyan dengan animasi tulisan sambung.
+- Hitung usia 0 sampai 15.
+- Adegan surat di meja dan transisi menuju kue.
+- Buku mini dengan navigasi tombol dan swipe.
+- Setelah halaman terakhir buku, pengguna masuk ke adegan kue stroberi bergaya 3D.
+- Ketuk kue tiga kali untuk memunculkan kertas ucapan dengan ilustrasi hati SVG bergaya sketsa pensil.
+- Musik mulai setelah tombol pembuka disentuh dan mengulang secara native setelah seluruh trek selesai.
+
+## Menjalankan lokal
+
+Jalankan server dari folder proyek:
 
 ```bash
-termux-setup-storage
-cd ~/storage/downloads
-unzip thisday.zip
-cd thisday
 python -m http.server 8080
 ```
 
-Buka browser Android dan kunjungi `http://127.0.0.1:8080`.
+Buka `http://127.0.0.1:8080`.
 
-Untuk menghentikan server, kembali ke Termux lalu tekan `Ctrl + C`.
+## GitHub Pages
 
-## Memasang di GitHub Pages
-
-1. Buat repository baru di GitHub.
-2. Ekstrak `thisday.zip`.
-3. Unggah **isi folder `thisday`** ke root repository, sehingga `index.html`, `assets/`, dan `music/` berada di tingkat paling atas.
-4. Buka **Settings → Pages**.
-5. Pada bagian Build and deployment, pilih **Deploy from a branch**, branch `main`, folder `/(root)`, lalu simpan.
-6. Tunggu proses publikasi selesai dan buka alamat Pages yang ditampilkan GitHub.
-
-Catatan: GitHub Pages membuat isi situs tersedia secara publik. Jangan mengunggah data pribadi atau rahasia ke repository.
+Unggah isi folder proyek ke root repository, lalu aktifkan GitHub Pages dari `Settings → Pages` dengan sumber `Deploy from a branch`, branch `main`, folder `/ (root)`.
